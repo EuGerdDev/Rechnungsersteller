@@ -25,7 +25,7 @@ let sum = 0;
 function showCosts() {
     let resultcostcontainer = document.getElementById("resultcostcontainer");
     let companyInput = document.getElementById("companyInput").value;
-    resultcostcontainer.innerHTML = `<div class="cost"><span class="costname">Name</span><span class="costamount">Menge</span><span class="costcost">Euro</span><span class="costsum">Euro</span></div>`;
+    resultcostcontainer.innerHTML = `<div class="cost"><span class="costname">Name</span><span class="costamount">Menge</span><span class="costcost">EUR</span><span class="costsum">EUR</span></div>`;
     sum = 0;
     for (let index = 0; index < costs.length; index++) {
         if(costs[index].status == "active"){
